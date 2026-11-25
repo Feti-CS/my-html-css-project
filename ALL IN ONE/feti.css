@@ -1,0 +1,22 @@
+body{
+    background-color:rgb(168, 206, 219);
+}
+.im{
+    display: flex;
+    flex-direction: horizontal;
+}
+.CM{
+    display: flex;
+    flex-direction: horizontal;
+    gap: 20px;
+}
+img{
+    width: 200px;
+    height: 150px;
+    border-radius: 15%;
+}
+.button{
+    background-color: rgb(14, 4, 14);
+
+
+}

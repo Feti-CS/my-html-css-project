@@ -1,0 +1,76 @@
+h1{
+    width: 500px;
+    height: 100px;
+    text-align: center;
+    line-height: 50px;
+    padding: 20px;
+    background-color:rgb(5, 131, 62);
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    
+}
+.container{
+    padding: 20px;
+    border-radius: 25px;
+    background-color: aliceblue;
+    box-shadow: 2px 2px 6px rgb(0,0,0,0.7);
+
+    
+}
+.N{
+    width: 70px;
+    height: 20px;
+    text-align: center;
+    padding: 20px;
+    background-color:rgb(125, 141, 136);
+    border-radius: 15px;
+    font-size: 25px;
+
+}
+.num{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.boxes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.T{
+    background-color:rgb(134, 228, 162);
+    width: 100px;
+    height: 25px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+}
+.T2{
+    background-color:rgb(134, 228, 162);
+    width: 100px;
+    height: 25px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+
+}
+.T3{
+    background-color:rgb(134, 228, 162);
+    width: 100px;
+    height: 25px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+    
+}
